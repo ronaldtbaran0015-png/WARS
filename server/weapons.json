@@ -1,0 +1,386 @@
+{
+  "small": [
+    {
+      "id": "FA-01",
+      "n": "AK-47",
+      "origin": "Soviet Union",
+      "year": 1949,
+      "role": "Assault rifle",
+      "st": "In service",
+      "spec": "7.62×39 mm · gas-operated",
+      "desc": "Designed by Mikhail Kalashnikov and adopted by the Soviet Army in 1949. Known for simple construction and reliability, it is one of the most widely produced firearms in history.",
+      "wiki": "AK-47"
+    },
+    {
+      "id": "FA-02",
+      "n": "M4 carbine",
+      "origin": "United States",
+      "year": 1994,
+      "role": "Carbine",
+      "st": "In service",
+      "spec": "5.56×45 mm NATO · select-fire",
+      "desc": "A shortened derivative of the M16 family, adopted by the US Army in 1994 and used as a primary individual weapon by many US units.",
+      "wiki": "M4_carbine"
+    },
+    {
+      "id": "FA-03",
+      "n": "HK416",
+      "origin": "Germany",
+      "year": 2005,
+      "role": "Assault rifle",
+      "st": "In service",
+      "spec": "5.56×45 mm NATO · short-stroke piston",
+      "desc": "Developed by Heckler & Koch as a piston-driven alternative to the M4 family. Adopted by several armed forces, including those of France and Norway.",
+      "wiki": "HK416"
+    },
+    {
+      "id": "FA-04",
+      "n": "FN SCAR",
+      "origin": "Belgium",
+      "year": 2009,
+      "role": "Battle rifle family",
+      "st": "In service",
+      "spec": "5.56×45 mm (SCAR-L) or 7.62×51 mm (SCAR-H)",
+      "desc": "Modular rifle family built by FN Herstal for US Special Operations Command, entering service in 2009.",
+      "wiki": "FN_SCAR"
+    },
+    {
+      "id": "FA-05",
+      "n": "Glock 17",
+      "origin": "Austria",
+      "year": 1982,
+      "role": "Pistol",
+      "st": "In service",
+      "spec": "9×19 mm · 17-round magazine",
+      "desc": "Polymer-framed service pistol adopted by the Austrian military in 1982 and later by police and armed forces in many countries.",
+      "wiki": "Glock_17"
+    },
+    {
+      "id": "FA-06",
+      "n": "M1911",
+      "origin": "United States",
+      "year": 1911,
+      "role": "Pistol",
+      "st": "Limited service",
+      "spec": ".45 ACP · 7-round magazine",
+      "desc": "Standard US sidearm from 1911 until the M9 replaced it in the 1980s. Still used in limited military roles and widely owned by civilians.",
+      "wiki": "M1911_pistol"
+    },
+    {
+      "id": "FA-07",
+      "n": "Barrett M82",
+      "origin": "United States",
+      "year": 1982,
+      "role": "Anti-materiel rifle",
+      "st": "In service",
+      "spec": ".50 BMG · semi-automatic",
+      "desc": "Large-caliber semi-automatic rifle designed by Ronnie Barrett. Used by many militaries for long-range anti-materiel roles.",
+      "wiki": "Barrett_M82"
+    },
+    {
+      "id": "FA-08",
+      "n": "Dragunov SVD",
+      "origin": "Soviet Union",
+      "year": 1963,
+      "role": "Designated marksman rifle",
+      "st": "In service",
+      "spec": "7.62×54 mmR · semi-automatic",
+      "desc": "Adopted by the Soviet Army in 1963 as a squad-level marksman rifle and still used in many countries.",
+      "wiki": "Dragunov_sniper_rifle"
+    }
+  ],
+  "armor": [
+    {
+      "id": "AR-01",
+      "n": "M1 Abrams",
+      "origin": "United States",
+      "year": 1980,
+      "role": "Main battle tank",
+      "st": "In service",
+      "spec": "4 crew · 120 mm smoothbore (M1A1 and later)",
+      "desc": "Entered US Army service in 1980 with a 105 mm gun. M1A1 and later variants carry a 120 mm smoothbore gun, and a gas turbine engine powers the tank.",
+      "wiki": "M1_Abrams"
+    },
+    {
+      "id": "AR-02",
+      "n": "Leopard 2",
+      "origin": "Germany",
+      "year": 1979,
+      "role": "Main battle tank",
+      "st": "In service",
+      "spec": "4 crew · 120 mm smoothbore",
+      "desc": "German main battle tank that entered service in 1979 and is operated by many NATO and other armies.",
+      "wiki": "Leopard_2"
+    },
+    {
+      "id": "AR-03",
+      "n": "T-90",
+      "origin": "Russia",
+      "year": 1993,
+      "role": "Main battle tank",
+      "st": "In service",
+      "spec": "3 crew · 125 mm smoothbore",
+      "desc": "Russian main battle tank developed from the T-72 line. An autoloader keeps the crew at three.",
+      "wiki": "T-90"
+    },
+    {
+      "id": "AR-04",
+      "n": "Challenger 2",
+      "origin": "United Kingdom",
+      "year": 1998,
+      "role": "Main battle tank",
+      "st": "In service",
+      "spec": "4 crew · 120 mm rifled gun",
+      "desc": "British main battle tank in service since 1998, notable for a rifled main gun when most current tanks use smoothbore guns.",
+      "wiki": "Challenger_2"
+    },
+    {
+      "id": "AR-05",
+      "n": "K2 Black Panther",
+      "origin": "South Korea",
+      "year": 2014,
+      "role": "Main battle tank",
+      "st": "In service",
+      "spec": "3 crew · 120 mm smoothbore",
+      "desc": "South Korean tank with an autoloader, in service since 2014. Poland has ordered K2 tanks for its army.",
+      "wiki": "K2_Black_Panther"
+    },
+    {
+      "id": "AR-06",
+      "n": "Merkava Mk 4",
+      "origin": "Israel",
+      "year": 2004,
+      "role": "Main battle tank",
+      "st": "In service",
+      "spec": "4 crew · 120 mm smoothbore",
+      "desc": "Fourth generation of the Israeli Merkava line, in service since 2004. The engine sits at the front to add protection for the crew.",
+      "wiki": "Merkava"
+    }
+  ],
+  "air": [
+    {
+      "id": "AC-01",
+      "n": "F-22 Raptor",
+      "origin": "United States",
+      "year": 2005,
+      "role": "Air superiority fighter",
+      "st": "In service",
+      "spec": "1 crew · Mach 2+ · stealth",
+      "desc": "Fifth-generation stealth fighter that entered US Air Force service in 2005. Production ended in 2011 and it has never been exported.",
+      "wiki": "Lockheed_Martin_F-22_Raptor"
+    },
+    {
+      "id": "AC-02",
+      "n": "F-35 Lightning II",
+      "origin": "United States",
+      "year": 2015,
+      "role": "Multirole stealth fighter",
+      "st": "In service",
+      "spec": "1 crew · about Mach 1.6 · variants A, B and C",
+      "desc": "Fifth-generation multirole fighter. The F-35B reached initial operational capability with the US Marine Corps in 2015.",
+      "wiki": "Lockheed_Martin_F-35_Lightning_II"
+    },
+    {
+      "id": "AC-03",
+      "n": "Su-57",
+      "origin": "Russia",
+      "year": 2020,
+      "role": "Multirole stealth fighter",
+      "st": "In service",
+      "spec": "1 crew · Mach 2 class",
+      "desc": "Russian fifth-generation fighter. The first production aircraft was delivered to the Russian Aerospace Forces in 2020, and numbers in service remain small.",
+      "wiki": "Sukhoi_Su-57"
+    },
+    {
+      "id": "AC-04",
+      "n": "Eurofighter Typhoon",
+      "origin": "Multinational",
+      "year": 2003,
+      "role": "Multirole fighter",
+      "st": "In service",
+      "spec": "1–2 crew · Mach 2 class · delta wing",
+      "desc": "Built by a consortium of the UK, Germany, Italy and Spain, and in service since 2003.",
+      "wiki": "Eurofighter_Typhoon"
+    },
+    {
+      "id": "AC-05",
+      "n": "Dassault Rafale",
+      "origin": "France",
+      "year": 2001,
+      "role": "Multirole fighter",
+      "st": "In service",
+      "spec": "1–2 crew · about Mach 1.8",
+      "desc": "French twin-engine delta-wing fighter, in service with the French Navy from 2001 and the Air Force from 2006.",
+      "wiki": "Dassault_Rafale"
+    },
+    {
+      "id": "AC-06",
+      "n": "A-10 Thunderbolt II",
+      "origin": "United States",
+      "year": 1977,
+      "role": "Close air support",
+      "st": "In service",
+      "spec": "1 crew · 30 mm GAU-8 cannon",
+      "desc": "Armored attack aircraft built around its GAU-8 Avenger rotary cannon. In US service since 1977.",
+      "wiki": "Fairchild_Republic_A-10_Thunderbolt_II"
+    },
+    {
+      "id": "AC-07",
+      "n": "B-2 Spirit",
+      "origin": "United States",
+      "year": 1997,
+      "role": "Stealth bomber",
+      "st": "In service",
+      "spec": "2 crew · flying wing",
+      "desc": "Flying-wing stealth bomber that entered US Air Force service in 1997. Only 21 were built.",
+      "wiki": "Northrop_Grumman_B-2_Spirit"
+    },
+    {
+      "id": "AC-08",
+      "n": "MQ-9 Reaper",
+      "origin": "United States",
+      "year": 2007,
+      "role": "Uncrewed aerial vehicle",
+      "st": "In service",
+      "spec": "Uncrewed · endurance over 24 hours",
+      "desc": "Remotely piloted aircraft for surveillance and strike missions, in US Air Force service since 2007.",
+      "wiki": "General_Atomics_MQ-9_Reaper"
+    },
+    {
+      "id": "AC-09",
+      "n": "AH-64 Apache",
+      "origin": "United States",
+      "year": 1986,
+      "role": "Attack helicopter",
+      "st": "In service",
+      "spec": "2 crew · 30 mm M230 chain gun",
+      "desc": "Twin-engine attack helicopter in US Army service since 1986. The AH-64D and AH-64E add radar and upgraded avionics.",
+      "wiki": "Boeing_AH-64_Apache"
+    }
+  ],
+  "naval": [
+    {
+      "id": "NV-01",
+      "n": "USS Gerald R. Ford (CVN-78)",
+      "origin": "United States",
+      "year": 2017,
+      "role": "Aircraft carrier",
+      "st": "In service",
+      "spec": "Roughly 100,000 t · nuclear-powered",
+      "desc": "Lead ship of the Ford class, commissioned in 2017. Uses electromagnetic catapults in place of steam catapults.",
+      "wiki": "USS_Gerald_R._Ford"
+    },
+    {
+      "id": "NV-02",
+      "n": "Arleigh Burke class",
+      "origin": "United States",
+      "year": 1991,
+      "role": "Guided-missile destroyer",
+      "st": "In service",
+      "spec": "About 9,000 t · Aegis combat system",
+      "desc": "US Navy destroyer class. The lead ship, USS Arleigh Burke, was commissioned in 1991 and dozens of the class are in service.",
+      "wiki": "Arleigh_Burke-class_destroyer"
+    },
+    {
+      "id": "NV-03",
+      "n": "Type 45 destroyer",
+      "origin": "United Kingdom",
+      "year": 2009,
+      "role": "Air-defence destroyer",
+      "st": "In service",
+      "spec": "About 8,000 t · Sea Viper missile system",
+      "desc": "Royal Navy destroyer class built for fleet air defence. The lead ship, HMS Daring, was commissioned in 2009.",
+      "wiki": "Type_45_destroyer"
+    },
+    {
+      "id": "NV-04",
+      "n": "Virginia class",
+      "origin": "United States",
+      "year": 2004,
+      "role": "Nuclear attack submarine",
+      "st": "In service",
+      "spec": "About 7,900 t submerged · nuclear-powered",
+      "desc": "US Navy attack submarines. The lead boat, USS Virginia, was commissioned in 2004.",
+      "wiki": "Virginia-class_submarine"
+    },
+    {
+      "id": "NV-05",
+      "n": "Admiral Kuznetsov",
+      "origin": "Russia",
+      "year": 1990,
+      "role": "Aircraft carrier",
+      "st": "Limited service",
+      "spec": "About 58,000 t · ski-jump flight deck",
+      "desc": "Russia’s only aircraft carrier, commissioned in 1990 and under repair or refit for long periods in recent years.",
+      "wiki": "Russian_aircraft_carrier_Admiral_Kuznetsov"
+    }
+  ],
+  "missile": [
+    {
+      "id": "MS-01",
+      "n": "MIM-104 Patriot",
+      "origin": "United States",
+      "year": 1981,
+      "role": "Surface-to-air missile system",
+      "st": "In service",
+      "spec": "Mobile · medium to long range · PAC-3 missile",
+      "desc": "US air defense system in service since 1981, used by the US and many allies against aircraft and ballistic missiles.",
+      "wiki": "MIM-104_Patriot"
+    },
+    {
+      "id": "MS-02",
+      "n": "S-400 Triumf",
+      "origin": "Russia",
+      "year": 2007,
+      "role": "Surface-to-air missile system",
+      "st": "In service",
+      "spec": "Range up to about 400 km with the longest-range missile",
+      "desc": "Russian long-range air defense system that entered service in 2007 and is operated by several countries.",
+      "wiki": "S-400_missile_system"
+    },
+    {
+      "id": "MS-03",
+      "n": "Iron Dome",
+      "origin": "Israel",
+      "year": 2011,
+      "role": "Short-range air defense",
+      "st": "In service",
+      "spec": "Intercepts rockets and shells at roughly 4–70 km",
+      "desc": "Israeli system designed to intercept short-range rockets and artillery shells. First deployed in 2011.",
+      "wiki": "Iron_Dome"
+    },
+    {
+      "id": "MS-04",
+      "n": "FIM-92 Stinger",
+      "origin": "United States",
+      "year": 1981,
+      "role": "Man-portable air defense",
+      "st": "In service",
+      "spec": "Shoulder-fired · range about 4.8 km",
+      "desc": "Infrared-guided missile fired from the shoulder, in US service since 1981.",
+      "wiki": "FIM-92_Stinger"
+    },
+    {
+      "id": "MS-05",
+      "n": "FGM-148 Javelin",
+      "origin": "United States",
+      "year": 1996,
+      "role": "Anti-tank missile",
+      "st": "In service",
+      "spec": "Man-portable · range about 2.5 km, longer on later variants",
+      "desc": "Fire-and-forget infantry anti-tank missile that entered US service in 1996 and attacks armored vehicles from above.",
+      "wiki": "FGM-148_Javelin"
+    },
+    {
+      "id": "MS-06",
+      "n": "BGM-109 Tomahawk",
+      "origin": "United States",
+      "year": 1983,
+      "role": "Cruise missile",
+      "st": "In service",
+      "spec": "Subsonic · range over 1,600 km",
+      "desc": "Long-range subsonic cruise missile launched from ships and submarines, in service since 1983.",
+      "wiki": "Tomahawk_(missile_family)"
+    }
+  ]
+}
